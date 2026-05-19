@@ -1,0 +1,8 @@
+/* Basic Portfolio Styles */
+body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; padding: 0; }
+header { background: #333; color: #fff; padding: 1rem 0; text-align: center; }
+nav { display: flex; justify-content: center; background: #444; }
+av a { color: #fff; margin: 0 15px; text-decoration: none; }
+
+section { padding: 2rem; text-align: center; }
+footer { background: #333; color: #fff; text-align: center; padding: 1rem; border-top: 1px solid #555; }
